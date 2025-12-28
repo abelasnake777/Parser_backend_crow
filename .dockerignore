@@ -1,0 +1,17 @@
+# Ignore build artifacts
+build/
+*.o
+*.a
+
+# Ignore local config
+*.log
+*.cache
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Git
+.git
+.gitignore
