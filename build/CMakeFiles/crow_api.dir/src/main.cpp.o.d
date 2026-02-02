@@ -886,4 +886,13 @@ CMakeFiles/crow_api.dir/src/main.cpp.o: \
  /usr/include/c++/13/map /usr/include/c++/13/bits/stl_tree.h \
  /usr/include/c++/13/bits/stl_map.h \
  /usr/include/c++/13/bits/stl_multimap.h \
- /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/crow/socket_acceptors.h
+ /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/crow/socket_acceptors.h \
+ /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/crow/middlewares/cors.h \
+ /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/grammar.hpp \
+ /usr/include/c++/13/set /usr/include/c++/13/bits/stl_set.h \
+ /usr/include/c++/13/bits/stl_multiset.h \
+ /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/parser.hpp \
+ /home/abel_asnake/Documents/Compiler_Design/Backtracking_and_OperatorPrecedence_Parsing_Project/crow_api/include/operator_parser.hpp \
+ /usr/include/c++/13/stack /usr/include/c++/13/deque \
+ /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
+ /usr/include/c++/13/bits/stl_stack.h
